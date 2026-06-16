@@ -94,7 +94,7 @@ export default function GraphCanvas() {
       >
         <Background
           variant={BackgroundVariant.Dots}
-          gap={20}
+          gap={20} bgColor="#444"
           size={1}
         />
 
